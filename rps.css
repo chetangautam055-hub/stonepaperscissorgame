@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lato:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(ellipse at top, #1a1f3a 0%, #0d0f1e 60%, #000 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 72px 20px;
+  font-family: 'Lato', sans-serif;
+  color: #e8dfc8;
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: 10px;
+  color: #c9a84c;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  text-align: center;
+  text-shadow: 0 0 32px rgba(201, 168, 76, 0.4);
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+  margin: 20px auto 48px;
+}
+
+.buttonrow {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 36px;
+  margin: 0 0 56px;
+  width: 100%;
+}
+
+.movebutton {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 168, 76, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+  flex-shrink: 0;
+}
+
+.movebutton:hover {
+  background: rgba(201, 168, 76, 0.1);
+  transform: translateY(-6px) scale(1.07);
+  border-color: rgba(201, 168, 76, 0.75);
+}
+
+.movebutton:active {
+  transform: scale(0.97);
+}
+
+.moveimage {
+  height: 70px;
+  filter: drop-shadow(0 2px 8px rgba(201, 168, 76, 0.25));
+}
+
+.result {
+  font-family: 'Cinzel', serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #c9a84c;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  min-height: 40px;
+  text-align: center;
+  text-shadow: 0 0 20px rgba(201, 168, 76, 0.3);
+  text-transform: uppercase;
+}
+
+.move {
+  font-size: 15px;
+  color: rgba(232, 223, 200, 0.6);
+  letter-spacing: 2px;
+  min-height: 36px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.move .moveimage {
+  height: 36px;
+  vertical-align: middle;
+  margin: 0 6px;
+}
+
+.score {
+  margin-top: 40px;
+  padding: 22px 64px;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 4px;
+  background: rgba(201, 168, 76, 0.04);
+  font-size: 16px;
+  letter-spacing: 3px;
+  color: rgba(232, 223, 200, 0.85);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.resetbutton {
+  background: transparent;
+  border: 1px solid rgba(201, 168, 76, 0.4);
+  color: rgba(201, 168, 76, 0.75);
+  padding: 14px 48px;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-family: 'Lato', sans-serif;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.resetbutton:hover {
+  background: rgba(201, 168, 76, 0.1);
+  color: #c9a84c;
+  border-color: #c9a84c;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 40px 12px;
+  }
+
+  .title {
+    font-size: 24px;
+    letter-spacing: 5px;
+  }
+
+  .title::after {
+    width: 120px;
+    margin: 14px auto 28px;
+  }
+
+  .buttonrow {
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .movebutton {
+    width: 100px;
+    height: 100px;
+  }
+
+  .moveimage {
+    height: 44px;
+  }
+
+  .result {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+
+  .move {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .move .moveimage {
+    height: 28px;
+  }
+
+  .score {
+    padding: 14px 24px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-top: 24px;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+
+  .resetbutton {
+    padding: 12px 36px;
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+}
